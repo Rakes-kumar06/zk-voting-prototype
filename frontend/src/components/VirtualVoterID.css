@@ -1,0 +1,98 @@
+/* Basic styling for the Virtual Voter ID card */
+.voter-card {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    max-width: 400px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.voter-card.locked {
+    background-color: #ffebee; /* Light red when locked */
+    border-left: 5px solid #e57373;
+}
+
+.voter-card.unlocked {
+    background-color: #e8f5e9; /* Light green when unlocked */
+    border-left: 5px solid #81c784;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.card-header h3 {
+    margin: 0;
+    color: #333;
+}
+
+.chip-icon {
+    width: 30px;
+    height: 20px;
+    background-color: #bdbdbd;
+    border-radius: 4px;
+}
+
+.card-body p {
+    margin: 10px 0;
+    color: #555;
+}
+
+.pin-lock {
+    margin-top: 15px;
+}
+
+.pin-lock label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #666;
+}
+
+
+.pin-lock input[type="password"] {
+    width: calc(100% - 22px); /* Adjust width to fit padding and border */
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.pin-lock button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+    width: 100%;
+}
+
+.pin-lock button:hover {
+    background-color: #45a049;
+}
+
+.status-unlocked {
+    color: #388e3c;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.error-message {
+    color: #d32f2f;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
